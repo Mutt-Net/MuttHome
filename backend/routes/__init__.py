@@ -1,3 +1,5 @@
 def register_routes(app):
     from backend.routes.dashboard import dashboard_bp
-    app.register_blueprint(dashboard_bp, url_prefix='/api')
+    from backend.routes.calendar import calendar_bp
+    for bp in [dashboard_bp, calendar_bp]:
+        app.register_blueprint(bp, url_prefix='/api')
