@@ -1,0 +1,51 @@
+.agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dayBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dayHeader {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--color-divider);
+  margin-bottom: 4px;
+}
+
+.event {
+  display: flex;
+  gap: 1rem;
+  padding: 0.35rem 0.5rem;
+  background: var(--color-surface);
+  border-left: 2px solid var(--color-accent-dim);
+}
+
+.event:hover {
+  border-left-color: var(--color-accent);
+  background: var(--color-surface-inset);
+}
+
+.time {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  min-width: 60px;
+}
+
+.title {
+  font-size: 0.8rem;
+  color: var(--color-text-primary);
+}
+
+.empty {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}

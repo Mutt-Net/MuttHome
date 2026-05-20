@@ -1,0 +1,76 @@
+.month {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.1em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.weekdayHeader {
+  font-size: 0.65rem;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.cell {
+  min-height: 72px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  padding: 0.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.otherMonth {
+  opacity: 0.35;
+}
+
+.today {
+  border-color: var(--color-accent);
+}
+
+.dayNum {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  align-self: flex-end;
+}
+
+.today .dayNum {
+  color: var(--color-accent);
+}
+
+.dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: var(--color-accent);
+  border-radius: 50%;
+}
+
+.more {
+  font-size: 0.6rem;
+  color: var(--color-text-secondary);
+}
