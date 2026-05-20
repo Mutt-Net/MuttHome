@@ -36,9 +36,19 @@ def get_upcoming_events(days: int = _DAYS_AHEAD) -> list[dict]:
         for event in result.get('items', []):
             title = event.get('summary', '(No title)')
             start_raw = event['start'].get('dateTime', event['start'].get('date', ''))
+            end_raw = event.get('end', {}).get('dateTime', event.get('end', {}).get('date', ''))
+            all_day = 'dateTime' not in event['start']
             date_str = start_raw[:10]
+            start_time = start_raw[11:16] if not all_day and len(start_raw) > 10 else None
+            end_time = end_raw[11:16] if not all_day and len(end_raw) > 10 else None
             if date_str:
-                items.append({'title': title, 'date': date_str})
+                items.append({
+                    'title': title,
+                    'date': date_str,
+                    'start_time': start_time,
+                    'end_time': end_time,
+                    'all_day': all_day,
+                })
 
         return items
 
