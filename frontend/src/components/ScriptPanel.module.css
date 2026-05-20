@@ -1,0 +1,104 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.loading {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sectionTitle {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.12em;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--color-divider);
+  margin-bottom: 0.4rem;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.6rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+}
+
+.itemRow:hover {
+  border-color: var(--color-accent-dim);
+}
+
+.itemName {
+  font-size: 0.8rem;
+  color: var(--color-text-primary);
+}
+
+.runBtn {
+  background: none;
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.75rem;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.runBtn:hover:not(:disabled) {
+  background: var(--color-accent-dim);
+}
+
+.runBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: var(--color-text-secondary);
+  color: var(--color-text-secondary);
+}
+
+.outputBox {
+  padding: 0.4rem 0.6rem;
+  background: var(--color-surface-inset);
+  border-left: 2px solid var(--color-divider);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stdout {
+  font-size: 0.75rem;
+  color: var(--color-text-primary);
+  white-space: pre-wrap;
+}
+
+.stderr {
+  font-size: 0.75rem;
+  color: var(--color-critical);
+  white-space: pre-wrap;
+}
+
+.ok {
+  font-size: 0.75rem;
+  color: var(--color-ok);
+}
+
+.exitCode {
+  font-size: 0.65rem;
+  color: var(--color-text-secondary);
+}
