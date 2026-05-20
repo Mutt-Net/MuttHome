@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+.gitignore
+node_modules/
+frontend/node_modules/
+tests/
+docs/
+*.db
+instance/
+token.json
+credentials.json
+.pytest_cache/
